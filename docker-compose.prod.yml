@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   architecture_dashboard:
     build:
@@ -34,5 +32,4 @@ volumes:
 networks:
   demo:
     driver: bridge
-    name: demo
-
+    name: proxmox_dashboard
